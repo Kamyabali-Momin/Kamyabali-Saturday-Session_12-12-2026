@@ -1,0 +1,1246 @@
+{
+  "tenants": [
+    {
+      "id": "TEN-KOMBEE",
+      "name": "Kombee Technologies",
+      "plan": "Enterprise",
+      "partnerAddon": true,
+      "region": "India (Mumbai)",
+      "status": "Active",
+      "customDomain": "hr.kombee.io",
+      "brandPrimary": "#009197",
+      "companies": [
+        {
+          "id": "CMP-IN",
+          "name": "Kombee India Pvt Ltd",
+          "country": "India",
+          "currency": "INR",
+          "taxId": "AABCK1234F"
+        },
+        {
+          "id": "CMP-AE",
+          "name": "Kombee Middle East FZ-LLC",
+          "country": "UAE",
+          "currency": "AED",
+          "taxId": "TRN-100293847"
+        }
+      ]
+    }
+  ],
+  "connectors": [
+    {
+      "id": "CON-1",
+      "name": "Microsoft 365 / Entra ID",
+      "category": "Identity & Mail",
+      "status": "Connected",
+      "lastCheck": "2026-12-12 10:00"
+    },
+    {
+      "id": "CON-2",
+      "name": "SpringVerify BGV",
+      "category": "Background Verification",
+      "status": "Connected",
+      "lastCheck": "2026-12-12 09:45"
+    },
+    {
+      "id": "CON-3",
+      "name": "Xoxoday Plum",
+      "category": "Rewards Aggregator",
+      "status": "Pending Commercial DPA",
+      "lastCheck": "—"
+    },
+    {
+      "id": "CON-4",
+      "name": "Zoho Books",
+      "category": "Accounting / ERP",
+      "status": "Connected",
+      "lastCheck": "2026-12-12 08:30"
+    }
+  ],
+  "apiKeys": [
+    {
+      "id": "KEY-33",
+      "name": "CI Verification Key",
+      "prefix": "sq_live_fed4",
+      "scopes": [
+        "read:employees"
+      ],
+      "expiresAt": "2027-12-31",
+      "status": "Active"
+    },
+    {
+      "id": "KEY-33",
+      "name": "CI Verification Key",
+      "prefix": "sq_live_6225",
+      "scopes": [
+        "read:employees"
+      ],
+      "expiresAt": "2027-12-31",
+      "status": "Active"
+    },
+    {
+      "id": "KEY-61",
+      "name": "CI Verification Key",
+      "prefix": "sq_live_68f4",
+      "scopes": [
+        "read:employees"
+      ],
+      "expiresAt": "2027-12-31",
+      "status": "Active"
+    },
+    {
+      "id": "KEY-95",
+      "name": "CI Verification Key",
+      "prefix": "sq_live_c7ce",
+      "scopes": [
+        "read:employees"
+      ],
+      "expiresAt": "2027-12-31",
+      "status": "Active"
+    },
+    {
+      "id": "KEY-51",
+      "name": "CI Verification Key",
+      "prefix": "sq_live_7a78",
+      "scopes": [
+        "read:employees"
+      ],
+      "expiresAt": "2027-12-31",
+      "status": "Active"
+    },
+    {
+      "id": "KEY-49",
+      "name": "CI Verification Key",
+      "prefix": "sq_live_5c09",
+      "scopes": [
+        "read:employees"
+      ],
+      "expiresAt": "2027-12-31",
+      "status": "Active"
+    },
+    {
+      "id": "KEY-42",
+      "name": "CI Verification Key",
+      "prefix": "sq_live_f478",
+      "scopes": [
+        "read:employees"
+      ],
+      "expiresAt": "2027-12-31",
+      "status": "Active"
+    },
+    {
+      "id": "KEY-71",
+      "name": "CI Verification Key",
+      "prefix": "sq_live_c4f9",
+      "scopes": [
+        "read:employees"
+      ],
+      "expiresAt": "2027-12-31",
+      "status": "Active"
+    },
+    {
+      "id": "KEY-26",
+      "name": "CI Verification Key",
+      "prefix": "sq_live_1b32",
+      "scopes": [
+        "read:employees"
+      ],
+      "expiresAt": "2027-12-31",
+      "status": "Active"
+    },
+    {
+      "id": "KEY-62",
+      "name": "CI Verification Key",
+      "prefix": "sq_live_94e0",
+      "scopes": [
+        "read:employees"
+      ],
+      "expiresAt": "2027-12-31",
+      "status": "Active"
+    },
+    {
+      "id": "KEY-29",
+      "name": "CI Verification Key",
+      "prefix": "sq_live_0643",
+      "scopes": [
+        "read:employees"
+      ],
+      "expiresAt": "2027-12-31",
+      "status": "Active"
+    },
+    {
+      "id": "KEY-78",
+      "name": "CI Verification Key",
+      "prefix": "sq_live_1ada",
+      "scopes": [
+        "read:employees"
+      ],
+      "expiresAt": "2027-12-31",
+      "status": "Active"
+    },
+    {
+      "id": "KEY-31",
+      "name": "CI Verification Key",
+      "prefix": "sq_live_ea1b",
+      "scopes": [
+        "read:employees"
+      ],
+      "expiresAt": "2027-12-31",
+      "status": "Active"
+    },
+    {
+      "id": "KEY-1",
+      "name": "Mobile App Production",
+      "prefix": "sq_live_9a2f",
+      "scopes": [
+        "attendance:write",
+        "leave:read"
+      ],
+      "expiresAt": "2027-06-30",
+      "status": "Active"
+    },
+    {
+      "id": "KEY-2",
+      "name": "ERP Journal Sync",
+      "prefix": "sq_live_4c1d",
+      "scopes": [
+        "payroll:read",
+        "expenses:read"
+      ],
+      "expiresAt": "2027-03-31",
+      "status": "Active"
+    }
+  ],
+  "requisitions": [
+    {
+      "id": "REQ-525",
+      "title": "QA Automation Lead",
+      "type": "New Headcount",
+      "department": "Engineering",
+      "grade": "L4",
+      "location": "Bengaluru",
+      "budgetCtc": 2000000,
+      "headcountAvailable": 1,
+      "status": "Pending Approval",
+      "approvals": [
+        {
+          "level": 1,
+          "role": "Department Head",
+          "status": "Pending"
+        },
+        {
+          "level": 2,
+          "role": "Finance Partner",
+          "status": "Pending"
+        }
+      ]
+    },
+    {
+      "id": "REQ-792",
+      "title": "QA Automation Lead",
+      "type": "New Headcount",
+      "department": "Engineering",
+      "grade": "L4",
+      "location": "Bengaluru",
+      "budgetCtc": 2000000,
+      "headcountAvailable": 1,
+      "status": "Pending Approval",
+      "approvals": [
+        {
+          "level": 1,
+          "role": "Department Head",
+          "status": "Pending"
+        },
+        {
+          "level": 2,
+          "role": "Finance Partner",
+          "status": "Pending"
+        }
+      ]
+    },
+    {
+      "id": "REQ-432",
+      "title": "QA Automation Lead",
+      "type": "New Headcount",
+      "department": "Engineering",
+      "grade": "L4",
+      "location": "Bengaluru",
+      "budgetCtc": 2000000,
+      "headcountAvailable": 1,
+      "status": "Pending Approval",
+      "approvals": [
+        {
+          "level": 1,
+          "role": "Department Head",
+          "status": "Pending"
+        },
+        {
+          "level": 2,
+          "role": "Finance Partner",
+          "status": "Pending"
+        }
+      ]
+    },
+    {
+      "id": "REQ-167",
+      "title": "QA Automation Lead",
+      "type": "New Headcount",
+      "department": "Engineering",
+      "grade": "L4",
+      "location": "Bengaluru",
+      "budgetCtc": 2000000,
+      "headcountAvailable": 1,
+      "status": "Pending Approval",
+      "approvals": [
+        {
+          "level": 1,
+          "role": "Department Head",
+          "status": "Pending"
+        },
+        {
+          "level": 2,
+          "role": "Finance Partner",
+          "status": "Pending"
+        }
+      ]
+    },
+    {
+      "id": "REQ-380",
+      "title": "QA Automation Lead",
+      "type": "New Headcount",
+      "department": "Engineering",
+      "grade": "L4",
+      "location": "Bengaluru",
+      "budgetCtc": 2000000,
+      "headcountAvailable": 1,
+      "status": "Pending Approval",
+      "approvals": [
+        {
+          "level": 1,
+          "role": "Department Head",
+          "status": "Pending"
+        },
+        {
+          "level": 2,
+          "role": "Finance Partner",
+          "status": "Pending"
+        }
+      ]
+    },
+    {
+      "id": "REQ-849",
+      "title": "QA Automation Lead",
+      "type": "New Headcount",
+      "department": "Engineering",
+      "grade": "L4",
+      "location": "Bengaluru",
+      "budgetCtc": 2000000,
+      "headcountAvailable": 1,
+      "status": "Pending Approval",
+      "approvals": [
+        {
+          "level": 1,
+          "role": "Department Head",
+          "status": "Pending"
+        },
+        {
+          "level": 2,
+          "role": "Finance Partner",
+          "status": "Pending"
+        }
+      ]
+    },
+    {
+      "id": "REQ-903",
+      "title": "QA Automation Lead",
+      "type": "New Headcount",
+      "department": "Engineering",
+      "grade": "L4",
+      "location": "Bengaluru",
+      "budgetCtc": 2000000,
+      "headcountAvailable": 1,
+      "status": "Pending Approval",
+      "approvals": [
+        {
+          "level": 1,
+          "role": "Department Head",
+          "status": "Pending"
+        },
+        {
+          "level": 2,
+          "role": "Finance Partner",
+          "status": "Pending"
+        }
+      ]
+    },
+    {
+      "id": "REQ-650",
+      "title": "QA Automation Lead",
+      "type": "New Headcount",
+      "department": "Engineering",
+      "grade": "L4",
+      "location": "Bengaluru",
+      "budgetCtc": 2000000,
+      "headcountAvailable": 1,
+      "status": "Pending Approval",
+      "approvals": [
+        {
+          "level": 1,
+          "role": "Department Head",
+          "status": "Pending"
+        },
+        {
+          "level": 2,
+          "role": "Finance Partner",
+          "status": "Pending"
+        }
+      ]
+    },
+    {
+      "id": "REQ-470",
+      "title": "QA Automation Lead",
+      "type": "New Headcount",
+      "department": "Engineering",
+      "grade": "L4",
+      "location": "Bengaluru",
+      "budgetCtc": 2000000,
+      "headcountAvailable": 1,
+      "status": "Pending Approval",
+      "approvals": [
+        {
+          "level": 1,
+          "role": "Department Head",
+          "status": "Pending"
+        },
+        {
+          "level": 2,
+          "role": "Finance Partner",
+          "status": "Pending"
+        }
+      ]
+    },
+    {
+      "id": "REQ-121",
+      "title": "QA Automation Lead",
+      "type": "New Headcount",
+      "department": "Engineering",
+      "grade": "L4",
+      "location": "Bengaluru",
+      "budgetCtc": 2000000,
+      "headcountAvailable": 1,
+      "status": "Pending Approval",
+      "approvals": [
+        {
+          "level": 1,
+          "role": "Department Head",
+          "status": "Pending"
+        },
+        {
+          "level": 2,
+          "role": "Finance Partner",
+          "status": "Pending"
+        }
+      ]
+    },
+    {
+      "id": "REQ-617",
+      "title": "QA Automation Lead",
+      "type": "New Headcount",
+      "department": "Engineering",
+      "grade": "L4",
+      "location": "Bengaluru",
+      "budgetCtc": 2000000,
+      "headcountAvailable": 1,
+      "status": "Pending Approval",
+      "approvals": [
+        {
+          "level": 1,
+          "role": "Department Head",
+          "status": "Pending"
+        },
+        {
+          "level": 2,
+          "role": "Finance Partner",
+          "status": "Pending"
+        }
+      ]
+    },
+    {
+      "id": "REQ-747",
+      "title": "QA Automation Lead",
+      "type": "New Headcount",
+      "department": "Engineering",
+      "grade": "L4",
+      "location": "Bengaluru",
+      "budgetCtc": 2000000,
+      "headcountAvailable": 1,
+      "status": "Pending Approval",
+      "approvals": [
+        {
+          "level": 1,
+          "role": "Department Head",
+          "status": "Pending"
+        },
+        {
+          "level": 2,
+          "role": "Finance Partner",
+          "status": "Pending"
+        }
+      ]
+    },
+    {
+      "id": "REQ-212",
+      "title": "QA Automation Lead",
+      "type": "New Headcount",
+      "department": "Engineering",
+      "grade": "L4",
+      "location": "Bengaluru",
+      "budgetCtc": 2000000,
+      "headcountAvailable": 1,
+      "status": "Pending Approval",
+      "approvals": [
+        {
+          "level": 1,
+          "role": "Department Head",
+          "status": "Pending"
+        },
+        {
+          "level": 2,
+          "role": "Finance Partner",
+          "status": "Pending"
+        }
+      ]
+    },
+    {
+      "id": "REQ-101",
+      "title": "Staff Backend Engineer (Multi-Tenant)",
+      "type": "New Headcount",
+      "department": "Engineering",
+      "grade": "L5",
+      "location": "Bengaluru",
+      "budgetCtc": 3000000,
+      "headcountAvailable": 2,
+      "status": "Released to Sourcing",
+      "approvals": [
+        {
+          "level": 1,
+          "role": "Department Head",
+          "status": "Approved",
+          "actor": "Vikram Rao"
+        },
+        {
+          "level": 2,
+          "role": "Finance Partner",
+          "status": "Approved",
+          "actor": "Rohan Deshmukh"
+        }
+      ]
+    },
+    {
+      "id": "REQ-102",
+      "title": "Financial Analyst (Backfill for EXIT-301)",
+      "type": "Backfill",
+      "department": "Finance",
+      "grade": "L3",
+      "location": "Mumbai",
+      "budgetCtc": 1500000,
+      "headcountAvailable": 1,
+      "status": "Pending Approval",
+      "approvals": [
+        {
+          "level": 1,
+          "role": "Department Head",
+          "status": "Pending"
+        },
+        {
+          "level": 2,
+          "role": "Finance Partner",
+          "status": "Pending"
+        }
+      ]
+    }
+  ],
+  "sourcingCandidates": [
+    {
+      "id": "SRC-1",
+      "reqId": "REQ-101",
+      "name": "Riya Chatterjee",
+      "source": "Direct Career Site",
+      "aiScore": 88,
+      "stage": "Shortlisted",
+      "consentVersion": "v2.4",
+      "duplicateFlag": false
+    },
+    {
+      "id": "SRC-2",
+      "reqId": "REQ-101",
+      "name": "Devansh Patel",
+      "source": "Partner: TalentBridge",
+      "aiScore": 81,
+      "stage": "AI Screened",
+      "consentVersion": "v2.4",
+      "duplicateFlag": false
+    },
+    {
+      "id": "SRC-3",
+      "reqId": "REQ-102",
+      "name": "Neha Kulkarni",
+      "source": "Employee Referral",
+      "aiScore": 76,
+      "stage": "Applied",
+      "consentVersion": "v2.4",
+      "duplicateFlag": true
+    }
+  ],
+  "interviews": [
+    {
+      "id": "INT-1",
+      "candidateName": "Riya Chatterjee",
+      "roleTitle": "Staff Backend Engineer",
+      "round": "Technical Architecture (L6 Panel)",
+      "mode": "AI Live Interview + Panel",
+      "scheduledAt": "2026-12-14 11:00 IST",
+      "status": "Scheduled",
+      "dropoutRisk": "Low (18)",
+      "executiveDecision": "Pending"
+    }
+  ],
+  "payrollRuns": [
+    {
+      "id": "PAY-2026-12",
+      "period": "December 2026",
+      "country": "India",
+      "employeesCount": 248,
+      "grossTotal": 42850000,
+      "netTotal": 35620000,
+      "status": "Under Review",
+      "preparedBy": "Sneha Kulkarni (Payroll)",
+      "checklistPassed": true
+    }
+  ],
+  "expenses": [
+    {
+      "id": "EXP-801",
+      "employeeName": "Aarav Mehta",
+      "category": "Client Travel & Stay",
+      "amount": 18450,
+      "policyBreach": false,
+      "ocrConfidence": 96,
+      "status": "Submitted"
+    },
+    {
+      "id": "EXP-802",
+      "employeeName": "Aisha Rahman",
+      "category": "Team Dinner",
+      "amount": 14200,
+      "policyBreach": true,
+      "ocrConfidence": 72,
+      "status": "Submitted"
+    }
+  ],
+  "partners": [
+    {
+      "id": "PRT-1",
+      "name": "TalentBridge Executive Search",
+      "status": "Approved",
+      "tier": "Gold",
+      "mfaEnabled": true,
+      "feeRule": "8.33% of Annual CTC",
+      "warrantyDays": 90,
+      "activeSubmissions": 4
+    }
+  ],
+  "audit": [
+    {
+      "id": "AUD-1797220426212-998",
+      "timestamp": "2026-12-14T03:53:46.213Z",
+      "tenantId": "TEN-KOMBEE",
+      "companyId": "CMP-IN",
+      "actor": "System",
+      "role": "HR Manager",
+      "module": "A1 Batch1",
+      "action": "Verified Audit Sync",
+      "target": "TEN-KOMBEE"
+    },
+    {
+      "id": "AUD-1797220426199",
+      "timestamp": "2026-12-14T03:53:46.199Z",
+      "tenantId": "TEN-KOMBEE",
+      "actor": "priya@kombee.io",
+      "role": "HR Manager",
+      "module": "A2 Auth",
+      "action": "Signed In (MFA Verified)",
+      "target": "Kombee Technologies"
+    },
+    {
+      "id": "AUD-1797074495322-602",
+      "timestamp": "2026-12-12T11:21:35.322Z",
+      "tenantId": "TEN-KOMBEE",
+      "companyId": "CMP-IN",
+      "actor": "System",
+      "role": "HR Manager",
+      "module": "A1 Batch1",
+      "action": "Verified Audit Sync",
+      "target": "TEN-KOMBEE"
+    },
+    {
+      "id": "AUD-1797074495310",
+      "timestamp": "2026-12-12T11:21:35.310Z",
+      "tenantId": "TEN-KOMBEE",
+      "actor": "priya@kombee.io",
+      "role": "HR Manager",
+      "module": "A2 Auth",
+      "action": "Signed In (MFA Verified)",
+      "target": "Kombee Technologies"
+    },
+    {
+      "id": "AUD-1797074486232-59",
+      "timestamp": "2026-12-12T11:21:26.232Z",
+      "tenantId": "TEN-KOMBEE",
+      "companyId": "CMP-IN",
+      "actor": "System",
+      "role": "HR Manager",
+      "module": "A1 Batch1",
+      "action": "Verified Audit Sync",
+      "target": "TEN-KOMBEE"
+    },
+    {
+      "id": "AUD-1797074486220",
+      "timestamp": "2026-12-12T11:21:26.220Z",
+      "tenantId": "TEN-KOMBEE",
+      "actor": "priya@kombee.io",
+      "role": "HR Manager",
+      "module": "A2 Auth",
+      "action": "Signed In (MFA Verified)",
+      "target": "Kombee Technologies"
+    },
+    {
+      "id": "AUD-1797074147422-903",
+      "timestamp": "2026-12-12T11:15:47.422Z",
+      "tenantId": "TEN-KOMBEE",
+      "companyId": "CMP-IN",
+      "actor": "System",
+      "role": "HR Manager",
+      "module": "A1 Batch1",
+      "action": "Verified Audit Sync",
+      "target": "TEN-KOMBEE"
+    },
+    {
+      "id": "AUD-1797074147404",
+      "timestamp": "2026-12-12T11:15:47.404Z",
+      "tenantId": "TEN-KOMBEE",
+      "actor": "priya@kombee.io",
+      "role": "HR Manager",
+      "module": "A2 Auth",
+      "action": "Signed In (MFA Verified)",
+      "target": "Kombee Technologies"
+    },
+    {
+      "id": "AUD-1797068124174-724",
+      "timestamp": "2026-12-12T09:35:24.174Z",
+      "tenantId": "TEN-KOMBEE",
+      "companyId": "CMP-IN",
+      "actor": "System",
+      "role": "HR Manager",
+      "module": "A1 Batch1",
+      "action": "Verified Audit Sync",
+      "target": "TEN-KOMBEE"
+    },
+    {
+      "id": "AUD-1797068124161",
+      "timestamp": "2026-12-12T09:35:24.161Z",
+      "tenantId": "TEN-KOMBEE",
+      "actor": "priya@kombee.io",
+      "role": "HR Manager",
+      "module": "A2 Auth",
+      "action": "Signed In (MFA Verified)",
+      "target": "Kombee Technologies"
+    },
+    {
+      "id": "AUD-1797067967325-14",
+      "timestamp": "2026-12-12T09:32:47.325Z",
+      "tenantId": "TEN-KOMBEE",
+      "companyId": "CMP-IN",
+      "actor": "System",
+      "role": "HR Manager",
+      "module": "A1 Batch1",
+      "action": "Verified Audit Sync",
+      "target": "TEN-KOMBEE"
+    },
+    {
+      "id": "AUD-1797067967295",
+      "timestamp": "2026-12-12T09:32:47.295Z",
+      "tenantId": "TEN-KOMBEE",
+      "actor": "priya@kombee.io",
+      "role": "HR Manager",
+      "module": "A2 Auth",
+      "action": "Signed In (MFA Verified)",
+      "target": "Kombee Technologies"
+    },
+    {
+      "id": "AUD-1797067863263-239",
+      "timestamp": "2026-12-12T09:31:03.263Z",
+      "tenantId": "TEN-KOMBEE",
+      "companyId": "CMP-IN",
+      "actor": "System",
+      "role": "HR Manager",
+      "module": "A1 Batch1",
+      "action": "Verified Audit Sync",
+      "target": "TEN-KOMBEE"
+    },
+    {
+      "id": "AUD-1797067863251",
+      "timestamp": "2026-12-12T09:31:03.251Z",
+      "tenantId": "TEN-KOMBEE",
+      "actor": "priya@kombee.io",
+      "role": "HR Manager",
+      "module": "A2 Auth",
+      "action": "Signed In (MFA Verified)",
+      "target": "Kombee Technologies"
+    }
+  ],
+  "idempotencyKeys": [],
+  "phase6": {
+    "links": [
+      {
+        "id": "LNK-01",
+        "candidateName": "Meera Krishnan",
+        "type": "Offer",
+        "status": "Active",
+        "issuedAt": "2026-12-10",
+        "expiresAt": "2026-12-17",
+        "extensionsUsed": 0,
+        "otpRequired": true
+      },
+      {
+        "id": "LNK-02",
+        "candidateName": "Arjun Sengupta",
+        "type": "Pre-Negotiation",
+        "status": "Active",
+        "issuedAt": "2026-12-01",
+        "expiresAt": "2026-12-24",
+        "extensionsUsed": 13,
+        "otpRequired": true
+      }
+    ],
+    "exitCases": [
+      {
+        "id": "EXIT-301",
+        "employeeId": "EMP-1103",
+        "employeeName": "Kabir Sharma",
+        "department": "Finance",
+        "exitType": "Voluntary Resignation",
+        "resignationStatus": "approved",
+        "proposedLwd": "2027-01-31",
+        "adjustedLwd": "2027-01-30",
+        "lwdRule": "Previous Working Day",
+        "retentionDecision": "Not retain",
+        "backfillDraftCreated": true,
+        "gate1Kt": "Employee Done",
+        "gate2Assets": "Pending",
+        "gate3Access": "Pending",
+        "gate4Interview": "Completed",
+        "gate5SettlementStatus": "Ready for release",
+        "settlementPreparedBy": "Sneha Kulkarni (Payroll)",
+        "settlementGross": 185000,
+        "settlementDeductions": 12000,
+        "settlementNet": 173000,
+        "rehireSuitability": "Eligible",
+        "documentsGenerated": false,
+        "caseClosed": false
+      }
+    ],
+    "bgvCallbacks": [
+      {
+        "id": "BGV-1797220426286",
+        "candidateName": "Meera Krishnan",
+        "consentVersion": "v2.4",
+        "status": "Cleared",
+        "verifiedAt": "2026-12-14T03:53:46.286Z"
+      },
+      {
+        "id": "BGV-1797074495427",
+        "candidateName": "Meera Krishnan",
+        "consentVersion": "v2.4",
+        "status": "Cleared",
+        "verifiedAt": "2026-12-12T11:21:35.427Z"
+      },
+      {
+        "id": "BGV-1797074486208",
+        "candidateName": "Meera Krishnan",
+        "consentVersion": "v2.4",
+        "status": "Cleared",
+        "verifiedAt": "2026-12-12T11:21:26.208Z"
+      },
+      {
+        "id": "BGV-1797074147492",
+        "candidateName": "Meera Krishnan",
+        "consentVersion": "v2.4",
+        "status": "Cleared",
+        "verifiedAt": "2026-12-12T11:15:47.492Z"
+      },
+      {
+        "id": "BGV-1797068124252",
+        "candidateName": "Meera Krishnan",
+        "consentVersion": "v2.4",
+        "status": "Cleared",
+        "verifiedAt": "2026-12-12T09:35:24.252Z"
+      },
+      {
+        "id": "BGV-1797067967385",
+        "candidateName": "Meera Krishnan",
+        "consentVersion": "v2.4",
+        "status": "Cleared",
+        "verifiedAt": "2026-12-12T09:32:47.385Z"
+      }
+    ],
+    "convertedEmployees": [
+      {
+        "id": "EMP-3351",
+        "name": "Meera Krishnan",
+        "department": "Engineering",
+        "status": "Active",
+        "itProvisioningMode": "Manual Handoff (R1)",
+        "joinedAt": "2026-12-14T03:53:46.294Z"
+      },
+      {
+        "id": "EMP-4443",
+        "name": "Meera Krishnan",
+        "department": "Engineering",
+        "status": "Active",
+        "itProvisioningMode": "Manual Handoff (R1)",
+        "joinedAt": "2026-12-12T11:21:35.434Z"
+      },
+      {
+        "id": "EMP-7618",
+        "name": "Meera Krishnan",
+        "department": "Engineering",
+        "status": "Active",
+        "itProvisioningMode": "Manual Handoff (R1)",
+        "joinedAt": "2026-12-12T11:21:26.217Z"
+      },
+      {
+        "id": "EMP-4526",
+        "name": "Meera Krishnan",
+        "department": "Engineering",
+        "status": "Active",
+        "itProvisioningMode": "Manual Handoff (R1)",
+        "joinedAt": "2026-12-12T11:15:47.499Z"
+      },
+      {
+        "id": "EMP-8759",
+        "name": "Meera Krishnan",
+        "department": "Engineering",
+        "status": "Active",
+        "itProvisioningMode": "Manual Handoff (R1)",
+        "joinedAt": "2026-12-12T09:35:24.260Z"
+      },
+      {
+        "id": "EMP-3388",
+        "name": "Meera Krishnan",
+        "department": "Engineering",
+        "status": "Active",
+        "itProvisioningMode": "Manual Handoff (R1)",
+        "joinedAt": "2026-12-12T09:32:47.392Z"
+      }
+    ]
+  },
+  "phase7": {
+    "kudos": [
+      {
+        "id": "KUD-1797068124417",
+        "senderId": "EMP-1797068124417",
+        "recipientId": "EMP-TARGET",
+        "date": "2026-12-12"
+      },
+      {
+        "id": "KUD-1797068124421",
+        "senderId": "EMP-1797068124417",
+        "recipientId": "EMP-TARGET",
+        "date": "2026-12-12"
+      },
+      {
+        "id": "KUD-1797068124427",
+        "senderId": "EMP-1797068124417",
+        "recipientId": "EMP-TARGET",
+        "date": "2026-12-12"
+      },
+      {
+        "id": "KUD-1797074147812",
+        "senderId": "EMP-1797074147808",
+        "recipientId": "EMP-TARGET",
+        "date": "2026-12-12"
+      },
+      {
+        "id": "KUD-1797074147816",
+        "senderId": "EMP-1797074147808",
+        "recipientId": "EMP-TARGET",
+        "date": "2026-12-12"
+      },
+      {
+        "id": "KUD-1797074147820",
+        "senderId": "EMP-1797074147808",
+        "recipientId": "EMP-TARGET",
+        "date": "2026-12-12"
+      },
+      {
+        "id": "KUD-1797074486447",
+        "senderId": "EMP-1797074486443",
+        "recipientId": "EMP-TARGET",
+        "date": "2026-12-12"
+      },
+      {
+        "id": "KUD-1797074486458",
+        "senderId": "EMP-1797074486443",
+        "recipientId": "EMP-TARGET",
+        "date": "2026-12-12"
+      },
+      {
+        "id": "KUD-1797074486462",
+        "senderId": "EMP-1797074486443",
+        "recipientId": "EMP-TARGET",
+        "date": "2026-12-12"
+      },
+      {
+        "id": "KUD-1797074495597",
+        "senderId": "EMP-1797074495594",
+        "recipientId": "EMP-TARGET",
+        "date": "2026-12-12"
+      },
+      {
+        "id": "KUD-1797074495601",
+        "senderId": "EMP-1797074495594",
+        "recipientId": "EMP-TARGET",
+        "date": "2026-12-12"
+      },
+      {
+        "id": "KUD-1797074495605",
+        "senderId": "EMP-1797074495594",
+        "recipientId": "EMP-TARGET",
+        "date": "2026-12-12"
+      },
+      {
+        "id": "KUD-1797220426534",
+        "senderId": "EMP-1797220426532",
+        "recipientId": "EMP-TARGET",
+        "date": "2026-12-14"
+      },
+      {
+        "id": "KUD-1797220426539",
+        "senderId": "EMP-1797220426532",
+        "recipientId": "EMP-TARGET",
+        "date": "2026-12-14"
+      },
+      {
+        "id": "KUD-1797220426543",
+        "senderId": "EMP-1797220426532",
+        "recipientId": "EMP-TARGET",
+        "date": "2026-12-14"
+      }
+    ],
+    "milestones": [
+      {
+        "id": "ML-1797068124438",
+        "dedupKey": "MS-1797068124439",
+        "points": 500
+      },
+      {
+        "id": "ML-1797074147837",
+        "dedupKey": "MS-1797074147832",
+        "points": 500
+      },
+      {
+        "id": "ML-1797074486476",
+        "dedupKey": "MS-1797074486471",
+        "points": 500
+      },
+      {
+        "id": "ML-1797074495615",
+        "dedupKey": "MS-1797074495612",
+        "points": 500
+      },
+      {
+        "id": "ML-1797220426555",
+        "dedupKey": "MS-1797220426552",
+        "points": 500
+      }
+    ],
+    "pips": [],
+    "tickets": [
+      {
+        "id": "TKT-701",
+        "subject": "Form 16 Query",
+        "status": "In Progress",
+        "claimedBy": "Agent-A"
+      }
+    ],
+    "assetRecoveries": []
+  },
+  "p7Selected": {
+    "goals": [
+      {
+        "id": "GOAL-1797220426564",
+        "owner": "Aarav Mehta",
+        "title": "Zero-Trust Audit",
+        "parentGoalId": null,
+        "progress": 0,
+        "status": "On Track"
+      },
+      {
+        "id": "GOAL-1797074495612",
+        "owner": "Aarav Mehta",
+        "title": "Zero-Trust Audit",
+        "parentGoalId": null,
+        "progress": 0,
+        "status": "On Track"
+      },
+      {
+        "id": "GOAL-1797074486434",
+        "owner": "Aarav Mehta",
+        "title": "Zero-Trust Audit",
+        "parentGoalId": null,
+        "progress": 0,
+        "status": "On Track"
+      },
+      {
+        "id": "GOAL-1797074147834",
+        "owner": "Aarav Mehta",
+        "title": "Zero-Trust Audit",
+        "parentGoalId": null,
+        "progress": 0,
+        "status": "On Track"
+      },
+      {
+        "id": "GOAL-1",
+        "owner": "Aarav Mehta",
+        "title": "Ship Multi-Tenant RLS Audit",
+        "parentGoalId": "OKR-ENG-1",
+        "progress": 72,
+        "status": "On Track"
+      },
+      {
+        "id": "GOAL-2",
+        "owner": "Aisha Rahman",
+        "title": "Reduce API p95 Latency < 500ms",
+        "parentGoalId": "OKR-ENG-1",
+        "progress": 45,
+        "status": "At Risk"
+      }
+    ],
+    "feedback": [
+      {
+        "id": "FB-1",
+        "target": "Aarav Mehta",
+        "type": "Peer",
+        "text": "Strong architecture reviews.",
+        "hrConfidential": false
+      },
+      {
+        "id": "FB-2",
+        "target": "Aarav Mehta",
+        "type": "Peer",
+        "text": "Helpful cross-team pairing.",
+        "hrConfidential": false
+      },
+      {
+        "id": "FB-3",
+        "target": "Aarav Mehta",
+        "type": "HR Note",
+        "text": "Succession readiness note (HR-only).",
+        "hrConfidential": true
+      }
+    ],
+    "meetings": [
+      {
+        "id": "MTG-1",
+        "employee": "Aarav Mehta",
+        "manager": "Vikram Rao (Mgr)",
+        "sharedNotes": "Discussed Q4 delivery milestones.",
+        "managerPrivateNotes": "Consider for Tech Lead track."
+      }
+    ],
+    "helpdeskTickets": [
+      {
+        "id": "HD-101",
+        "desk": "HR Desk",
+        "requester": "Aarav Mehta",
+        "subject": "Address Proof Letter",
+        "status": "Resolved",
+        "slaHours": 24,
+        "attachments": [
+          {
+            "filename": "proof.pdf",
+            "sizeBytes": 2048
+          },
+          {
+            "filename": "proof.pdf",
+            "sizeBytes": 2048
+          },
+          {
+            "filename": "proof.pdf",
+            "sizeBytes": 2048
+          },
+          {
+            "filename": "proof.pdf",
+            "sizeBytes": 2048
+          }
+        ],
+        "claimedBy": null
+      },
+      {
+        "id": "HD-102",
+        "desk": "Payroll Desk",
+        "requester": "Aisha Rahman",
+        "subject": "Tax Declaration Correction",
+        "status": "Open",
+        "slaHours": 12,
+        "attachments": [],
+        "claimedBy": null
+      }
+    ],
+    "outboundEvents": [
+      {
+        "event": "ticket.resolved",
+        "ticketId": "HD-101",
+        "emittedAt": "2026-12-12T11:15:47.885Z"
+      },
+      {
+        "event": "ticket.resolved",
+        "ticketId": "HD-101",
+        "emittedAt": "2026-12-12T11:21:26.478Z"
+      },
+      {
+        "event": "ticket.resolved",
+        "ticketId": "HD-101",
+        "emittedAt": "2026-12-12T11:21:35.653Z"
+      },
+      {
+        "event": "ticket.resolved",
+        "ticketId": "HD-101",
+        "emittedAt": "2026-12-14T03:53:46.623Z"
+      }
+    ],
+    "assets": [
+      {
+        "id": "AST-501",
+        "name": "MacBook Pro 14 M3",
+        "serial": "MBP-2026-501",
+        "state": "Allocated",
+        "assignee": "Aarav Mehta",
+        "cost": 185000,
+        "salvage": 25000,
+        "usefulLifeYears": 3,
+        "yearsUsed": 1
+      }
+    ],
+    "assetRequests": [
+      {
+        "id": "AREQ-1",
+        "employee": "Aarav Mehta",
+        "assetCategory": "Monitor 27\"",
+        "status": "Approved",
+        "decidedBy": "Asset Manager"
+      }
+    ]
+  }
+}
